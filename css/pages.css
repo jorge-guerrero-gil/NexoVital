@@ -1,0 +1,177 @@
+/* ==========================================================================
+   NexoVital - Estilos de páginas interiores (css/pages.css)
+   ========================================================================== */
+
+/* Cabecera de página interior */
+.page-hero {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+    color: #ffffff;
+    padding: 4rem 0 3.2rem 0;
+    text-align: center;
+}
+
+.page-hero h1 {
+    font-size: 2.3rem;
+    margin-bottom: 0.8rem;
+    font-weight: 800;
+}
+
+.page-hero p {
+    color: #cbd5e1;
+    max-width: 680px;
+    margin: 0 auto;
+    font-size: 1.08rem;
+}
+
+/* Bloques de contenido en dos columnas */
+.split-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    align-items: start;
+}
+
+.content-box {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 2rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.content-box h2,
+.content-box h3 {
+    color: var(--color-primary);
+    margin-bottom: 0.9rem;
+}
+
+.content-box p {
+    color: var(--color-text-muted);
+    margin-bottom: 1rem;
+}
+
+.content-box ul {
+    padding-left: 1.25rem;
+    color: var(--color-text-muted);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* Planes y suscripciones (product.html) */
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1.8rem;
+    align-items: stretch;
+}
+
+.pricing-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 2.2rem 1.8rem;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    transition: var(--transition);
+}
+
+.pricing-card.featured {
+    border: 2px solid var(--color-accent);
+    box-shadow: var(--shadow-md);
+    position: relative;
+}
+
+.pricing-badge {
+    position: absolute;
+    top: -13px;
+    right: 20px;
+    background-color: var(--color-accent);
+    color: #ffffff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 0.25rem 0.75rem;
+    border-radius: 50px;
+}
+
+.pricing-card h3 {
+    color: var(--color-primary);
+    font-size: 1.35rem;
+    margin-bottom: 0.5rem;
+}
+
+.price {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--color-primary);
+    margin: 0.75rem 0 1.2rem 0;
+}
+
+.price span {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--color-text-muted);
+}
+
+.pricing-features {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    margin-bottom: 1.8rem;
+    flex-grow: 1;
+}
+
+.pricing-features li {
+    color: var(--color-text-muted);
+    font-size: 0.95rem;
+    padding-left: 1.4rem;
+    position: relative;
+}
+
+.pricing-features li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--color-accent);
+    font-weight: 700;
+}
+
+/* Tarjetas de socios (partners.html) */
+.partner-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.partner-card .partner-meta {
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    margin-bottom: 0.4rem;
+}
+
+.partner-link {
+    display: inline-block;
+    margin-top: 1.2rem;
+    font-weight: 600;
+    color: var(--color-accent);
+    font-size: 0.95rem;
+}
+
+.partner-link:hover {
+    text-decoration: underline;
+}
+
+/* Responsive páginas interiores */
+@media (max-width: 860px) {
+    .split-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-hero h1 {
+        font-size: 1.9rem;
+    }
+}

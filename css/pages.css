@@ -175,3 +175,9 @@
         font-size: 1.9rem;
     }
 }
+/* Cuadrícula 2x2 exclusiva para Socios (partners.html) */
+.partners-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.8rem;
+}
